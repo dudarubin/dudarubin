@@ -16,60 +16,41 @@
 
 ---
 
-## 🛠️ Technologies
+<h2 align="center">🛠️ Technologies</h2>
 
-### Front-end
+<h3 align="center">Front-end</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### Back-end & Programming
+<h3 align="center">Back-end & Programming</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
-### Databases
+<h3 align="center">Databases</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=postgres" />
 </p>
 
-### Tools
+<h3 align="center">Tools</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
-
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📫 Contact</h2>
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true"
-  />
-</p>
-
-<p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true"
-  />
-</p>
-
----
-
-## 📫 Contact
-
-<p>
   <a href="https://www.linkedin.com/in/eduardar/">
-    <img src="https://img.shields.io/badge/LinkedIn-LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
   <a href="mailto:eduardarubin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
