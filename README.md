@@ -16,7 +16,7 @@
 
 ---
 
-<h2 align="center">🛠️ Technologies</h2>
+<h2 align="center"> Technologies</h2>
 
 <h3 align="center">Front-end</h3>
 
@@ -41,7 +41,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
----
+
 
 <h2 align="center"> Contact</h2>
 
