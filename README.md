@@ -6,13 +6,13 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Computer Science student at **PUCRS**
-- 💻 Interested in **Software Development**, especially Front-end and Back-end
-- 🌱 Currently improving my skills and exploring new technologies
-- 🚀 Looking for an **internship opportunity in Software Development**
-- 🤝 Interested in working on challenging projects and collaborating with development teams
+- Computer Science student at **PUCRS**
+- Interested in **Software Development**, especially Front-end and Back-end
+- Currently improving my skills and exploring new technologies
+- Looking for an **internship opportunity in Software Development**
+- Interested in working on challenging projects and collaborating with development teams
 
 ---
 
@@ -43,7 +43,7 @@
 </p>
 ---
 
-<h2 align="center">📫 Contact</h2>
+<h2 align="center"> Contact</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/eduardar/">
