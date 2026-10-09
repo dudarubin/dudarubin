@@ -27,7 +27,7 @@
 <h3 align="center">Back-end & Programming</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python" />
+  <img src="https://skillicons.dev/icons?i=java,python,c" />
 </p>
 
 <h3 align="center">Databases</h3>
